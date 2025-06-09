@@ -1,30 +1,57 @@
-# Zyro website design
+# 👕 Zyro BD — Acid-Washed Streetwear Revolution
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+Welcome to the official repository for **Zyro BD**, a personal clothing startup aiming to revolutionize the acid-washed fashion scene in Bangladesh. This site was built to serve as both a digital storefront and a tech showcase of modern web development skills.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/omar-rasins-projects/v0-zyro-website-design)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/Cl06kLZlMnz)
+> ⚡ Built with performance, elegance, and simplicity to impress users and recruiters alike.
 
-## Overview
+---
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## 🌐 Live Website
 
-## Deployment
+🔗 [Visit Zyro BD](https://v0-zyro-website-design-7xhtqz.vercel.app/)
 
-Your project is live at:
+---
 
-**[https://vercel.com/omar-rasins-projects/v0-zyro-website-design](https://vercel.com/omar-rasins-projects/v0-zyro-website-design)**
+## ✨ Features
 
-## Build your app
+- 🛍️ **Product Display** – Sleek, minimal layout showcasing acid-washed apparel
+- 🧾 **Cart & Checkout Flow** – Functional e-commerce features for a smooth user journey
+- 📱 **Responsive Design** – Optimized for desktops, tablets, and mobile devices
+- 🎨 **Minimal Aesthetic** – Modern and clean UI with a focus on product visuals
 
-Continue building your app on:
+---
 
-**[https://v0.dev/chat/projects/Cl06kLZlMnz](https://v0.dev/chat/projects/Cl06kLZlMnz)**
+## 🧠 Tech Stack
 
-## How It Works
+- **TypeScript** – Type-safe development for scalability
+- **CSS** – Custom styling with component-level control
+- **TSX (React)** – Component-driven architecture for modular, maintainable code
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+---
+
+## 📁 Project Purpose
+
+This website acts as:
+- A **frontend showcase** for the Zyro BD brand
+- A **technical portfolio** for job recruiters to explore development skills and attention to UI/UX
+
+---
+
+## 🧑‍💻 Author
+
+**Muhammad Omar Rasin**  
+Founder, Developer & Designer — Zyro BD  
+omarasinyt@gmail.com
+
+---
+
+## 🚀 Future Vision
+
+Zyro BD is more than a brand — it's a movement. With innovation in both fashion and technology, we aim to reshape the acid-washed culture in Bangladesh, one fit at a time.
+
+---
+
+## ⭐️ Star This Repo
+
+If you found this interesting or inspiring, consider starring the repo to support the project!
+
