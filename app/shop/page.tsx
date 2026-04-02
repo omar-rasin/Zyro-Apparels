@@ -46,27 +46,27 @@ export default function Shop() {
   return (
     <div className="pt-16">
       {/* Shop Header */}
-      <section className="bg-zyro-black py-20 text-center text-zyro-offwhite">
+      <section className="bg-noctra-black py-20 text-center text-noctra-offwhite">
         <div className="container mx-auto px-4">
           <h1 className="mb-4 text-4xl font-bold tracking-tighter md:text-5xl">
-            SHOP <span className="text-zyro-orange">ALL</span>
+            SHOP <span className="text-noctra-orange">ALL</span>
           </h1>
-          <p className="mx-auto max-w-2xl text-zyro-offwhite/80">
+          <p className="mx-auto max-w-2xl text-noctra-offwhite/80">
             Browse our collection of premium acid-washed streetwear designed for those who live on the edge.
           </p>
         </div>
       </section>
 
       {/* Product Categories */}
-      <section className="bg-zyro-offwhite py-12">
+      <section className="bg-noctra-offwhite py-12">
         <div className="container mx-auto px-4">
           <div className="mb-12 flex flex-wrap justify-center gap-4">
             <Button
               variant={selectedCategory === "all" ? "default" : "outline"}
               className={
                 selectedCategory === "all"
-                  ? "bg-zyro-black text-zyro-offwhite hover:bg-zyro-black/90"
-                  : "border-zyro-black text-zyro-black hover:bg-zyro-black hover:text-zyro-offwhite"
+                  ? "bg-noctra-black text-noctra-offwhite hover:bg-noctra-black/90"
+                  : "border-noctra-black text-noctra-black hover:bg-noctra-black hover:text-noctra-offwhite"
               }
               onClick={() => handleCategoryClick("all")}
             >
@@ -122,33 +122,33 @@ export default function Shop() {
                     />
                   </div>
                   <div className="p-4">
-                    <h3 className="mb-1 text-lg font-medium text-zyro-black">{product.name}</h3>
-                    <p className="text-zyro-orange">৳{product.price}</p>
+                    <h3 className="mb-1 text-lg font-medium text-noctra-black">{product.name}</h3>
+                    <p className="text-noctra-orange">৳{product.price}</p>
                   </div>
                 </Link>
               ))}
             </div>
           ) : (
-            <div className="flex h-64 flex-col items-center justify-center rounded-lg border-2 border-dashed border-zyro-black/20 bg-zyro-offwhite p-12 text-center">
-              <h3 className="mb-2 text-3xl font-bold text-zyro-black">
-                COMING <span className="text-zyro-orange">SOON</span>
+            <div className="flex h-64 flex-col items-center justify-center rounded-lg border-2 border-dashed border-noctra-black/20 bg-noctra-offwhite p-12 text-center">
+              <h3 className="mb-2 text-3xl font-bold text-noctra-black">
+                COMING <span className="text-noctra-orange">SOON</span>
               </h3>
-              <p className="text-zyro-black/70">We're working on our new collection. Check back later for updates!</p>
+              <p className="text-noctra-black/70">We're working on our new collection. Check back later for updates!</p>
             </div>
           )}
         </div>
       </section>
 
       {/* Featured Collection Banner with plain orange background */}
-      <section className="bg-zyro-orange py-20">
-        <div className="container mx-auto px-4 text-center text-zyro-offwhite">
+      <section className="bg-noctra-orange py-20">
+        <div className="container mx-auto px-4 text-center text-noctra-offwhite">
           <h2 className="mb-6 text-3xl font-bold tracking-tighter md:text-4xl">NEW COLLECTION DROPPING SOON</h2>
           <p className="mx-auto mb-8 max-w-2xl">
             Be the first to know when our limited edition summer collection launches.
           </p>
 
           {!showEmailForm && !isSubmitted ? (
-            <Button className="bg-zyro-black hover:bg-zyro-black/90" onClick={handleNotifyClick}>
+            <Button className="bg-noctra-black hover:bg-noctra-black/90" onClick={handleNotifyClick}>
               GET NOTIFIED
             </Button>
           ) : isSubmitted ? (
@@ -156,12 +156,12 @@ export default function Shop() {
               <p>Thank you! We'll notify you when our new collection drops.</p>
             </div>
           ) : (
-            <div className="mx-auto max-w-md rounded-md bg-zyro-black/80 p-6 shadow-lg">
+            <div className="mx-auto max-w-md rounded-md bg-noctra-black/80 p-6 shadow-lg">
               <div className="mb-4 flex items-center justify-between">
                 <h3 className="text-xl font-bold">Get Notified</h3>
                 <button
                   onClick={() => setShowEmailForm(false)}
-                  className="text-zyro-offwhite/70 hover:text-zyro-orange"
+                  className="text-noctra-offwhite/70 hover:text-noctra-orange"
                 >
                   <X size={20} />
                 </button>
@@ -173,9 +173,9 @@ export default function Shop() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Your email address"
                   required
-                  className="rounded-md border border-zyro-offwhite/20 bg-transparent px-4 py-2 text-zyro-offwhite placeholder:text-zyro-offwhite/50 focus:border-zyro-orange focus:outline-none"
+                  className="rounded-md border border-noctra-offwhite/20 bg-transparent px-4 py-2 text-noctra-offwhite placeholder:text-noctra-offwhite/50 focus:border-noctra-orange focus:outline-none"
                 />
-                <Button type="submit" className="bg-zyro-black hover:bg-zyro-black/90">
+                <Button type="submit" className="bg-noctra-black hover:bg-noctra-black/90">
                   NOTIFY ME
                 </Button>
               </form>
@@ -186,4 +186,3 @@ export default function Shop() {
     </div>
   )
 }
-

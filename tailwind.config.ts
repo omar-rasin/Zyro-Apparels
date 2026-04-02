@@ -25,7 +25,7 @@ const config = {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
-        zyro: {
+        noctra: {
           orange: "#FF6B00",
           offwhite: "#F9F9F9",
           black: "#111111",
@@ -84,4 +84,3 @@ const config = {
 } satisfies Config
 
 export default config
-
