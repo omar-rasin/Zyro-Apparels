@@ -4,31 +4,31 @@ export default function About() {
   return (
     <div className="pt-16">
       {/* About Header */}
-      <section className="bg-zyro-black py-20 text-center text-zyro-offwhite">
+      <section className="bg-noctra-black py-20 text-center text-noctra-offwhite">
         <div className="container mx-auto px-4">
           <h1 className="mb-4 text-4xl font-bold tracking-tighter md:text-5xl">
-            ABOUT <span className="text-zyro-orange">ZYRO</span>
+            ABOUT <span className="text-noctra-orange">NOCTRA</span>
           </h1>
-          <p className="mx-auto max-w-2xl text-zyro-offwhite/80">
+          <p className="mx-auto max-w-2xl text-noctra-offwhite/80">
             We're more than just a clothing brand. We're a movement, a lifestyle, and a community.
           </p>
         </div>
       </section>
 
       {/* Our Story */}
-      <section className="bg-zyro-offwhite py-20">
+      <section className="bg-noctra-offwhite py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="mb-8 text-3xl font-bold tracking-tighter text-zyro-black md:text-4xl">OUR STORY</h2>
-            <div className="mb-12 space-y-6 text-left text-zyro-black/80">
+            <h2 className="mb-8 text-3xl font-bold tracking-tighter text-noctra-black md:text-4xl">OUR STORY</h2>
+            <div className="mb-12 space-y-6 text-left text-noctra-black/80">
               <p>
-                Zyro was born from a vision to revolutionize streetwear. Frustrated by the lack of bold, high-quality
+                Noctra was born from a vision to revolutionize streetwear. Frustrated by the lack of bold, high-quality
                 designs in the market, we set out to create something different—something that truly stood out. What
                 started as an idea between two friends quickly transformed into a brand committed to redefining
                 acid-washed fashion.
               </p>
               <p>
-                At Zyro, we believe streetwear is more than just clothing; it's a form of self-expression. Our mission
+                At Noctra, we believe streetwear is more than just clothing; it's a form of self-expression. Our mission
                 is to make high-quality, uniquely designed apparel accessible to everyone, without breaking the bank. We
                 launched with acid-washed t-shirts, blending creativity with comfort, and soon, we'll expand into
                 trousers and hoodies, bringing our signature style to more essentials.
@@ -39,7 +39,7 @@ export default function About() {
                 designs while remaining committed to ethical production and reducing our environmental footprint.
               </p>
               <p>
-                Zyro isn't just about fashion—it's about making a statement. This is just the beginning, and we're here
+                Noctra isn't just about fashion—it's about making a statement. This is just the beginning, and we're here
                 to disrupt the game. Join us in redefining streetwear, one bold piece at a time.
               </p>
             </div>
@@ -47,14 +47,14 @@ export default function About() {
           <div className="grid gap-8 md:grid-cols-2">
             <Image
               src="/placeholder.svg?height=600&width=800"
-              alt="ZYRO workshop"
+              alt="NOCTRA workshop"
               width={800}
               height={600}
               className="rounded-md object-cover"
             />
             <Image
               src="/placeholder.svg?height=600&width=800"
-              alt="ZYRO design process"
+              alt="Noctra design process"
               width={800}
               height={600}
               className="rounded-md object-cover"
@@ -64,14 +64,14 @@ export default function About() {
       </section>
 
       {/* Our Values */}
-      <section className="bg-zyro-black py-20 text-zyro-offwhite">
+      <section className="bg-noctra-black py-20 text-noctra-offwhite">
         <div className="container mx-auto px-4">
           <h2 className="mb-12 text-center text-3xl font-bold tracking-tighter md:text-4xl">
-            OUR <span className="text-zyro-orange">VALUES</span>
+            OUR <span className="text-noctra-orange">VALUES</span>
           </h2>
           <div className="grid gap-8 md:grid-cols-3">
-            <div className="rounded-md bg-zyro-black/50 p-8 text-center shadow-lg">
-              <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-zyro-orange text-zyro-offwhite">
+            <div className="rounded-md bg-noctra-black/50 p-8 text-center shadow-lg">
+              <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-noctra-orange text-noctra-offwhite">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
@@ -83,12 +83,12 @@ export default function About() {
                 </svg>
               </div>
               <h3 className="mb-2 text-xl font-bold">AUTHENTICITY</h3>
-              <p className="text-zyro-offwhite/70">
+              <p className="text-noctra-offwhite/70">
                 We create clothing that empowers individuals to express their true selves without compromise.
               </p>
             </div>
-            <div className="rounded-md bg-zyro-black/50 p-8 text-center shadow-lg">
-              <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-zyro-orange text-zyro-offwhite">
+            <div className="rounded-md bg-noctra-black/50 p-8 text-center shadow-lg">
+              <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-noctra-orange text-noctra-offwhite">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
@@ -105,12 +105,12 @@ export default function About() {
                 </svg>
               </div>
               <h3 className="mb-2 text-xl font-bold">CREATIVITY</h3>
-              <p className="text-zyro-offwhite/70">
+              <p className="text-noctra-offwhite/70">
                 We push boundaries and challenge conventions through innovative designs and techniques.
               </p>
             </div>
-            <div className="rounded-md bg-zyro-black/50 p-8 text-center shadow-lg">
-              <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-zyro-orange text-zyro-offwhite">
+            <div className="rounded-md bg-noctra-black/50 p-8 text-center shadow-lg">
+              <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-noctra-orange text-noctra-offwhite">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
@@ -127,7 +127,7 @@ export default function About() {
                 </svg>
               </div>
               <h3 className="mb-2 text-xl font-bold">SUSTAINABILITY</h3>
-              <p className="text-zyro-offwhite/70">
+              <p className="text-noctra-offwhite/70">
                 We're committed to ethical production practices and reducing our environmental footprint.
               </p>
             </div>
@@ -136,15 +136,15 @@ export default function About() {
       </section>
 
       {/* Team */}
-      <section className="bg-zyro-offwhite py-20">
+      <section className="bg-noctra-offwhite py-20">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center text-3xl font-bold tracking-tighter text-zyro-black md:text-4xl">
+          <h2 className="mb-12 text-center text-3xl font-bold tracking-tighter text-noctra-black md:text-4xl">
             THE TEAM
           </h2>
-          <div className="mx-auto max-w-4xl">
-            <div className="grid gap-12 sm:grid-cols-3">
+          <div className="mx-auto max-w-2xl">
+            <div className="flex flex-col justify-center gap-12 sm:flex-row sm:items-center">
               {teamMembers.map((member) => (
-                <div key={member.name} className="text-center">
+                <div key={member.name} className="flex flex-1 flex-col items-center text-center">
                   <div className="mb-4 overflow-hidden rounded-md">
                     <Image
                       src={member.image || "/placeholder.svg"}
@@ -154,8 +154,7 @@ export default function About() {
                       className="aspect-square w-full object-cover transition-transform duration-500 hover:scale-110"
                     />
                   </div>
-                  <h3 className="text-xl font-bold text-zyro-black">{member.name}</h3>
-                  <p className="text-zyro-orange">{member.role}</p>
+                  <h3 className="text-xl font-bold text-noctra-black">{member.name}</h3>
                 </div>
               ))}
             </div>
@@ -169,18 +168,10 @@ export default function About() {
 const teamMembers = [
   {
     name: "Omar Rasin",
-    role: "Head of Production & Quality Control",
     image: "/images/team/omar-rasin.png",
   },
   {
-    name: "Devneel Chakraborty",
-    role: "Head of Designs",
-    image: "/images/team/devneel-chakraborty.png",
-  },
-  {
-    name: "Ayman Murshed",
-    role: "Head of Shipments and Finance",
+    name: "Shifawat Alam",
     image: "/placeholder.svg?height=300&width=300",
   },
 ]
-

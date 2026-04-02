@@ -26,7 +26,7 @@ export default function Home() {
           <div className="w-full max-w-xl">
             <Image
               src="/images/logo-transparent.png"
-              alt="ZYRO"
+              alt="NOCTRA"
               width={800}
               height={267}
               className="h-auto w-full"
@@ -38,7 +38,7 @@ export default function Home() {
           <div className="absolute bottom-10 left-[calc(50%-50px)] animate-bounce">
             <button
               onClick={scrollToFeatured}
-              className="flex flex-col items-center text-zyro-black/70 transition-colors hover:text-zyro-orange"
+              className="flex flex-col items-center text-noctra-black/70 transition-colors hover:text-noctra-orange"
               aria-label="Scroll down"
             >
               <span className="mb-2 text-xs uppercase tracking-wider">Discover</span>
@@ -49,9 +49,9 @@ export default function Home() {
       </section>
 
       {/* Featured Collection */}
-      <section ref={featuredRef} className="bg-zyro-offwhite py-20">
+      <section ref={featuredRef} className="bg-noctra-offwhite py-20">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center text-3xl font-bold tracking-tighter text-zyro-black md:text-4xl">
+          <h2 className="mb-12 text-center text-3xl font-bold tracking-tighter text-noctra-black md:text-4xl">
             FEATURED COLLECTION
           </h2>
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -67,8 +67,8 @@ export default function Home() {
                   />
                 </div>
                 <div className="p-4">
-                  <h3 className="mb-1 text-lg font-medium text-zyro-black">{product.name}</h3>
-                  <p className="text-zyro-orange">৳{product.price}</p>
+                  <h3 className="mb-1 text-lg font-medium text-noctra-black">{product.name}</h3>
+                  <p className="text-noctra-orange">৳{product.price}</p>
                 </div>
               </Link>
             ))}
@@ -77,7 +77,7 @@ export default function Home() {
             <Button
               asChild
               variant="outline"
-              className="border-zyro-black px-8 text-zyro-black hover:bg-zyro-black hover:text-zyro-offwhite"
+              className="border-noctra-black px-8 text-noctra-black hover:bg-noctra-black hover:text-noctra-offwhite"
             >
               <Link href="/shop">
                 VIEW ALL PRODUCTS <ArrowRight className="ml-2 h-4 w-4" />
@@ -88,7 +88,7 @@ export default function Home() {
       </section>
 
       {/* Brand Statement */}
-      <section className="bg-zyro-orange py-20 text-zyro-offwhite">
+      <section className="bg-noctra-orange py-20 text-noctra-offwhite">
         <div className="container mx-auto px-4 text-center">
           <h2 className="mb-6 text-3xl font-bold tracking-tighter md:text-5xl">WEAR THE ATTITUDE</h2>
           <p className="mx-auto max-w-2xl text-lg">
@@ -99,12 +99,12 @@ export default function Home() {
       </section>
 
       {/* Instagram Feed */}
-      <section className="bg-zyro-offwhite py-20">
+      <section className="bg-noctra-offwhite py-20">
         <div className="container mx-auto px-4">
-          <h2 className="mb-2 text-center text-3xl font-bold tracking-tighter text-zyro-black md:text-4xl">
-            #ZYROSTYLE
+          <h2 className="mb-2 text-center text-3xl font-bold tracking-tighter text-noctra-black md:text-4xl">
+            #NOCTRASTYLE
           </h2>
-          <p className="mb-12 text-center text-zyro-black/70">Follow us on Instagram for daily inspiration</p>
+          <p className="mb-12 text-center text-noctra-black/70">Follow us on Instagram for daily inspiration</p>
           <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
             {instagramPosts.map((post, index) => (
               <Link key={index} href="#" className="overflow-hidden">
@@ -130,4 +130,3 @@ const instagramPosts = [
   { image: "/placeholder.svg?height=400&width=400" },
   { image: "/placeholder.svg?height=400&width=400" },
 ]
-

@@ -78,4 +78,3 @@ Total: ৳${totalPrice}
     return NextResponse.json({ error: "Failed to send order email" }, { status: 500 })
   }
 }
-

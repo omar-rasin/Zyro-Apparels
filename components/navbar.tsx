@@ -30,12 +30,12 @@ export default function Navbar() {
     <header
       className={cn(
         "fixed top-0 z-50 w-full transition-all duration-300",
-        isScrolled ? "bg-zyro-black bg-opacity-90 backdrop-blur-sm" : "bg-transparent",
+        isScrolled ? "bg-noctra-black bg-opacity-90 backdrop-blur-sm" : "bg-transparent",
       )}
     >
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
-        <Link href="/" className="text-2xl font-bold tracking-tighter text-zyro-orange">
-          ZYRO
+        <Link href="/" className="text-2xl font-bold tracking-tighter text-noctra-orange">
+          NOCTRA
         </Link>
 
         {/* Desktop Navigation */}
@@ -50,11 +50,11 @@ export default function Navbar() {
         <div className="flex items-center">
           <Link
             href="/cart"
-            className={`relative mr-4 ${isScrolled ? "text-zyro-offwhite" : "text-zyro-black"} hover:text-zyro-orange`}
+            className={`relative mr-4 ${isScrolled ? "text-noctra-offwhite" : "text-noctra-black"} hover:text-noctra-orange`}
           >
             <ShoppingBag size={24} />
             {totalItems > 0 && (
-              <span className="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-zyro-orange text-xs font-bold text-white">
+              <span className="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-noctra-orange text-xs font-bold text-white">
                 {totalItems}
               </span>
             )}
@@ -62,7 +62,7 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
-            className={`${isScrolled ? "text-zyro-offwhite" : "text-zyro-black"} md:hidden`}
+            className={`${isScrolled ? "text-noctra-offwhite" : "text-noctra-black"} md:hidden`}
             onClick={() => setIsOpen(!isOpen)}
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -72,7 +72,7 @@ export default function Navbar() {
 
       {/* Mobile Navigation */}
       {isOpen && (
-        <div className="absolute w-full bg-zyro-black bg-opacity-95 py-4 md:hidden">
+        <div className="absolute w-full bg-noctra-black bg-opacity-95 py-4 md:hidden">
           <div className="flex flex-col space-y-4 px-4">
             <MobileNavLink href="/" onClick={() => setIsOpen(false)}>
               HOME
@@ -100,7 +100,7 @@ function NavLink({ href, children }: { href: string; children: React.ReactNode }
   return (
     <Link
       href={href}
-      className="relative text-sm font-medium tracking-wider text-zyro-orange transition-colors after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-zyro-orange after:transition-all after:duration-300 hover:text-zyro-orange/80 hover:after:w-full"
+      className="relative text-sm font-medium tracking-wider text-noctra-orange transition-colors after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-noctra-orange after:transition-all after:duration-300 hover:text-noctra-orange/80 hover:after:w-full"
     >
       {children}
     </Link>
@@ -120,10 +120,9 @@ function MobileNavLink({
     <Link
       href={href}
       onClick={onClick}
-      className="block text-sm font-medium tracking-wider text-zyro-orange transition-colors hover:text-zyro-orange/80"
+      className="block text-sm font-medium tracking-wider text-noctra-orange transition-colors hover:text-noctra-orange/80"
     >
       {children}
     </Link>
   )
 }
-
